@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#152b49"/><stop offset="1" stop-color="#07111f"/></linearGradient>
+ <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#72b5ff"/><stop offset="1" stop-color="#2874dc"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#000" flood-opacity=".35"/></filter>
+</defs>
+<rect width="512" height="512" rx="112" fill="url(#bg)"/>
+<rect x="18" y="18" width="476" height="476" rx="100" fill="none" stroke="#8ebfff" stroke-opacity=".18" stroke-width="4"/>
+<g filter="url(#shadow)">
+ <path d="M118 133h276v36H118z" fill="#dceaff"/>
+ <path d="M151 169v78h210v-78" fill="none" stroke="#dceaff" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M178 247h156v34H178z" fill="url(#blue)"/>
+ <path d="M130 300h252l-25 49H155z" fill="#8ec4ff"/>
+ <path d="M178 349v29m156-29v29M145 378h222" fill="none" stroke="#dceaff" stroke-width="15" stroke-linecap="round"/>
+ <path d="M220 101h72" stroke="#72b5ff" stroke-width="14" stroke-linecap="round"/>
+ <path d="M256 82v39" stroke="#72b5ff" stroke-width="14" stroke-linecap="round"/>
+</g>
+<text x="256" y="455" text-anchor="middle" font-family="Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="8" fill="#fff">TERMO</text>
+</svg>

@@ -1,8 +1,10 @@
-const CACHE_NAME = 'termoform-v3';
+const CACHE_NAME = 'termoform-v4';
 const ASSETS = [
   './index.html',
   './manifest.json',
-  './logo-termoformadoras.svg'
+  './logo-termoformadoras.svg',
+  './icon-192.png',
+  './icon-512.png'
 ];
 
 self.addEventListener('install', event => {

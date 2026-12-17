@@ -241,7 +241,14 @@ table.tc td:not(.molde-col):active{background:var(--bg4)}
 <body>
 
 <div id="lock-screen">
-  <div class="lock-logo">⚙️</div>
+  <div class="lock-logo" aria-label="Logo Termoformadoras">
+    <svg viewBox="0 0 64 64" width="52" height="52" role="img" aria-hidden="true">
+      <path d="M9 13h46v7H9zM14 20v8h36v-8M19 28v7h26v-7" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M12 37h40l-5 10H17z" fill="#dceaff" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M22 47v7m20-7v7M17 54h30" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+      <path d="M25 9h14M32 5v8" fill="none" stroke="#b9d5ff" stroke-width="3" stroke-linecap="round"/>
+    </svg>
+  </div>
   <div class="lock-title">Termoformadoras</div>
   <div class="lock-sub">Sistema de gestión de programas<br>Ingresá la contraseña para continuar</div>
   <input class="lock-input" type="password" id="lock-input" placeholder="••••••••" maxlength="20"/>
@@ -779,7 +786,7 @@ function buscar(){
         ${p.velocidad?`<span class="rc-tag green">⚡ ${p.velocidad}</span>`:''}
         ${p.fecha?`<span class="rc-tag date">📅 ${p.fecha}${p.hora?' '+p.hora:''}</span>`:''}
       </div>
-      <div class="rc-bottom"><span class="rc-termo">🔧 ${p.termo}</span><span class="rc-arrow">Ver detalle ›</span></div>
+      <div class="rc-bottom"><span class="rc-termo">ILLIG ${p.termo}</span><span class="rc-arrow">Ver detalle ›</span></div>
     </div>`).join('');
 }
 function verDetalle(id){
